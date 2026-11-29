@@ -376,6 +376,13 @@
       "active": true
     },
     {
+      "code": "MNU1118",
+      "name": "Nasi Putih",
+      "price": 5000,
+      "category": "Makanan",
+      "active": true
+    },
+    {
       "code": "MNU0144",
       "name": "Lalapan ayam (tanpa nasi)",
       "price": 18000,
