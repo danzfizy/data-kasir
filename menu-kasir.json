@@ -377,14 +377,14 @@
     },
     {
       "code": "MNU0144",
-      "name": "Lalapan ayam",
+      "name": "Lalapan ayam (tanpa nasi)",
       "price": 18000,
       "category": "Makanan",
       "active": true
     },
     {
       "code": "MNU0145",
-      "name": "Lalapan bebek",
+      "name": "Lalapan bebek (tanpa nasi)",
       "price": 18000,
       "category": "Makanan",
       "active": true
