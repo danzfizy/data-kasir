@@ -1,0 +1,190 @@
+{
+  "categories": [
+    "Kopi panas",
+    "Kopi ice",
+    "Minuman teh",
+    "Minuman jus",
+    "Minuman wedang",
+    "Minuman susu",
+    "Snack",
+    "Makanan",
+    "Kacang & kerupuk"
+  ],
+  "products": [
+    {
+      "code": "MNU0089",
+      "name": "Kopi tubruk",
+      "price": 7000,
+      "category": "Kopi panas",
+      "active": true
+    },
+    {
+      "code": "MNU0090",
+      "name": "Kopi jahe",
+      "price": 10000,
+      "category": "Kopi panas",
+      "active": true
+    },
+    {
+      "code": "MNU0091",
+      "name": "Kopi susu saring",
+      "price": 10000,
+      "category": "Kopi panas",
+      "active": true
+    },
+    {
+      "code": "MNU0092",
+      "name": "Butter kopi",
+      "price": 10000,
+      "category": "Kopi panas",
+      "active": true
+    },
+    {
+      "code": "MNU0093",
+      "name": "Ice kopi hazelnut",
+      "price": 15000,
+      "category": "Kopi ice",
+      "active": true
+    },
+    {
+      "code": "MNU0094",
+      "name": "Ice kopi gula aren",
+      "price": 15000,
+      "category": "Kopi ice",
+      "active": true
+    },
+    {
+      "code": "MNU0098",
+      "name": "Teh hangat",
+      "price": 6000,
+      "category": "Minuman teh",
+      "active": true
+    },
+    {
+      "code": "MNU0099",
+      "name": "Teh panas",
+      "price": 6000,
+      "category": "Minuman teh",
+      "active": true
+    },
+    {
+      "code": "MNU0100",
+      "name": "Lemon tea hot",
+      "price": 7000,
+      "category": "Minuman teh",
+      "active": true
+    },
+    {
+      "code": "MNU0101",
+      "name": "Lemon tea ice",
+      "price": 8000,
+      "category": "Minuman teh",
+      "active": true
+    },
+    {
+      "code": "MNU0102",
+      "name": "Ice tea",
+      "price": 7000,
+      "category": "Minuman teh",
+      "active": true
+    },
+    {
+      "code": "MNU0103",
+      "name": "Thai milk tea",
+      "price": 14000,
+      "category": "Minuman teh",
+      "active": true
+    },
+    {
+      "code": "MNU0104",
+      "name": "Greentea milk",
+      "price": 14000,
+      "category": "Minuman teh",
+      "active": true
+    },
+    {
+      "code": "MNU0105",
+      "name": "Jus alpukat",
+      "price": 18000,
+      "category": "Minuman jus",
+      "active": true
+    },
+    {
+      "code": "MNU0106",
+      "name": "Jus melon",
+      "price": 18000,
+      "category": "Minuman jus",
+      "active": true
+    },
+    {
+      "code": "MNU0107",
+      "name": "Jus buah naga",
+      "price": 18000,
+      "category": "Minuman jus",
+      "active": true
+    },
+    {
+      "code": "MNU0108",
+      "name": "Jus semangka",
+      "price": 15000,
+      "category": "Minuman jus",
+      "active": true
+    },
+    {
+      "code": "MNU0109",
+      "name": "Jus mangga",
+      "price": 18000,
+      "category": "Minuman jus",
+      "active": true
+    },
+    {
+      "code": "MNU0110",
+      "name": "Jus jambu",
+      "price": 18000,
+      "category": "Minuman jus",
+      "active": true
+    },
+    {
+      "code": "MNU0111",
+      "name": "Jus nanas",
+      "price": 15000,
+      "category": "Minuman jus",
+      "active": true
+    },
+    {
+      "code": "MNU0112",
+      "name": "Wedang uwuh",
+      "price": 10000,
+      "category": "Minuman wedang",
+      "active": true
+    },
+    {
+      "code": "MNU0113",
+      "name": "Wedang jahe",
+      "price": 8000,
+      "category": "Minuman wedang",
+      "active": true
+    },
+    {
+      "code": "MNU0114",
+      "name": "Wedang jeggrang",
+      "price": 10000,
+      "category": "Minuman wedang",
+      "active": true
+    },
+    {
+      "code": "MNU0115",
+      "name": "Wedang jeggrang jumbo",
+      "price": 12000,
+      "category": "Minuman wedang",
+      "active": true
+    },
+    {
+      "code": "MNU0116",
+      "name": "Soda gembira",
+      "price": 12000,
+      "category": "Minuman susu",
+      "active": true
+    }
+  ]
+}
