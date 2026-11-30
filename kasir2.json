@@ -1,6 +1,7 @@
 {
   "categories": [
     "Kopi panas",
+    "air",
     "Kopi ice",
     "Minuman teh",
     "Minuman jus",
@@ -16,6 +17,27 @@
       "name": "Kopi tubruk",
       "price": 7000,
       "category": "Kopi panas",
+      "active": true
+    },
+    {
+      "code": "MNU001189",
+      "name": "Mineral Dingin",
+      "price": 5000,
+      "category": "air",
+      "active": true
+    },
+    {
+      "code": "MNU0097189",
+      "name": "Mineral",
+      "price": 4000,
+      "category": "air",
+      "active": true
+    },
+    {
+      "code": "MNU071189",
+      "name": "Teh Jahe",
+      "price": 8000,
+      "category": "Minuman wedang",
       "active": true
     },
     {
@@ -282,13 +304,6 @@
       "name": "French fries",
       "price": 12000,
       "category": "Snack",
-      "active": true
-    },
-    {
-      "code": "MNU0131",
-      "name": "Nasi goreng biasa",
-      "price": 16000,
-      "category": "Makanan",
       "active": true
     },
     {
