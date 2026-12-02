@@ -20,6 +20,20 @@
       "active": true
     },
     {
+      "code": "MNU0089",
+      "name": "Jeruk Hangat",
+      "price": 6000,
+      "category": "Minuman teh",
+      "active": true
+    },
+    {
+      "code": "MNU0089",
+      "name": "Jeruk Panas",
+      "price": 6000,
+      "category": "Minuman teh",
+      "active": true
+    },
+    {
       "code": "MNU001189",
       "name": "Mineral Dingin",
       "price": 5000,
