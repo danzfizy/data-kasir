@@ -27,6 +27,13 @@
       "active": true
     },
     {
+      "code": "MNU008281289",
+      "name": "Ice Jeruk",
+      "price": 7000,
+      "category": "Minuman teh",
+      "active": true
+    },
+    {
       "code": "MNU008909",
       "name": "Jeruk Panas",
       "price": 6000,
