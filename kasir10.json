@@ -169,7 +169,7 @@
     {
       "code": "MNU0108",
       "name": "Jus semangka",
-      "price": 15000,
+      "price": 18000,
       "category": "Minuman jus",
       "active": true
     },
@@ -281,7 +281,7 @@
     {
       "code": "MNU0124",
       "name": "Pisang goreng",
-      "price": 13000,
+      "price": 14000,
       "category": "Snack",
       "active": true
     },
