@@ -20,6 +20,13 @@
       "active": true
     },
     {
+      "code": "MNU0089",
+      "name": "Susu Jahe",
+      "price": 10000,
+      "category": "Minuman wedang",
+      "active": true
+    },
+    {
       "code": "MNU0082889",
       "name": "Jeruk Hangat",
       "price": 6000,
